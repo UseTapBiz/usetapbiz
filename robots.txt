@@ -1,0 +1,14 @@
+# TapBiz - robots.txt
+User-agent: *
+Allow: /
+
+# Sitemap
+Sitemap: https://tapbiz.com.br/sitemap.xml
+
+# Crawl-delay (opcional, para servidores compartilhados)
+# Crawl-delay: 10
+
+# Não bloquear recursos necessários para renderização
+# User-agent: Googlebot
+# Allow: /styles.css
+# Allow: /fonts/
